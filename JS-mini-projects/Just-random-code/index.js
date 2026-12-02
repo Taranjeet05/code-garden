@@ -43,3 +43,28 @@ console.log("Checking Harry:", contactMap.has("Harry"));
 
 // Size
 console.log("Checking the Size of map:", contactMap.size);
+
+console.log("********************************************");
+
+const myMap = new Map();
+
+const keyString = "a string";
+const keyObj = {};
+const keyFunc = () => {};
+
+// setting the values
+myMap.set(keyString, "Value associated with 'a string' 🪖");
+myMap.set(keyObj, "Value associated with keyObject 💚");
+myMap.set(keyFunc, "Value associated with keyFunc ✨");
+
+// getting the Values
+console.log("Getting the value of 'a string':", myMap.get(keyString)); // Getting the value of 'a string': Value associated with 'a string' 🪖
+console.log("Getting the value of keyObject:", myMap.get(keyObj)); // Getting the value of keyObject: Value associated with keyObject 💚
+console.log("Getting the Value of keyFunc:", myMap.get(keyFunc)); // Getting the Value of keyFunc: Value associated with keyFunc ✨
+
+console.log(myMap.get("a string")); // Value associated with 'a string' 🪖
+console.log(myMap.get({})); // undefined
+console.log(myMap.get(() => {})); //undefined
+
+console.log("//////////*");
+console.log(myMap);
