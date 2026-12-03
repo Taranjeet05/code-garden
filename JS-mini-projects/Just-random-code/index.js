@@ -118,3 +118,24 @@ console.log("********************************************************");
 bingoMap.forEach((key, value) => {
   console.log(`Getting keys & values using foreach: ${key} : ${value} `);
 });
+
+console.log("********************************************************");
+
+// Relation with Array objects
+
+const kvArray = [
+  ["key1", "value 1"],
+  ["key 2", "value 2"],
+];
+
+const bin = new Map(kvArray);
+console.log(`Getting bin key1 value:`, bin.get("key1"));
+console.log("Getting key and value in Array :>", Array.from(bin));
+console.log("Getting key and value in Array using spread operator :>", [
+  ...bin,
+]);
+
+// Getting keys and values separate
+
+console.log("Getting Keys:", Array.from(bin.keys()));
+console.log("Getting Values:", Array.from(bin.values()));
