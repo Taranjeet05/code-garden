@@ -82,3 +82,31 @@ console.log(singleMap);
 const otherNaN = Number("Foo");
 
 console.log("Getting the Value of anotherMap:", singleMap.get(otherNaN));
+
+console.log("*-*******************************************");
+
+// Iterating Map with for...of
+
+const bingoMap = new Map();
+
+bingoMap.set(0, "Zero");
+bingoMap.set(1, "One");
+bingoMap.set(2, "Two");
+
+console.log("Accessing Bingo Map :::>", bingoMap);
+
+for (const [key, value] of bingoMap) {
+  console.log(`${key} = ${value}`);
+}
+
+for (const key of bingoMap.keys()) {
+  console.log("key of bingoMap :>", key);
+}
+
+for (const value of bingoMap.values()) {
+  console.log("Values of Bingo Map :>", value);
+}
+
+for (const [key, value] of bingoMap.entries()) {
+  console.log(`${key} > ${value}`);
+}
