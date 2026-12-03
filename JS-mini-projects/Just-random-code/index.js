@@ -139,3 +139,40 @@ console.log("Getting key and value in Array using spread operator :>", [
 
 console.log("Getting Keys:", Array.from(bin.keys()));
 console.log("Getting Values:", Array.from(bin.values()));
+
+console.log("********************************************************");
+
+// Cloning and merging Maps
+
+const original = [
+  [1, "One"],
+  [2, "two"],
+];
+
+const clone = new Map(original);
+
+console.log(clone.get(1));
+console.log(clone.get(2));
+
+console.log(original === clone); // false (useful for shallow comparison)
+
+console.log("********************************************************");
+
+const first = new Map([
+  [1, "one"],
+  [2, "two"],
+  [3, "three"],
+]);
+
+const second = new Map([
+  [1, "uno"],
+  [2, "dos"],
+]);
+
+const merged = new Map([...first, ...second]);
+
+console.log(merged.get(1)); // uno
+console.log(merged.get(2)); // dos
+console.log(merged.get(3)); // three
+
+console.log("********************************************************");
