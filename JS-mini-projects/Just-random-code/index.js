@@ -68,3 +68,17 @@ console.log(myMap.get(() => {})); //undefined
 
 console.log("//////////*");
 console.log(myMap);
+
+console.log("************************************************");
+
+const singleMap = new Map();
+
+singleMap.set(NaN, "not a number");
+
+console.log("Getting NaN Value:", singleMap.get(NaN));
+
+console.log(singleMap);
+
+const otherNaN = Number("Foo");
+
+console.log("Getting the Value of anotherMap:", singleMap.get(otherNaN));
