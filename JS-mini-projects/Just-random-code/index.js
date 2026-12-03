@@ -110,3 +110,11 @@ for (const value of bingoMap.values()) {
 for (const [key, value] of bingoMap.entries()) {
   console.log(`${key} > ${value}`);
 }
+
+console.log("********************************************************");
+
+// Iterating Map with forEach()
+
+bingoMap.forEach((key, value) => {
+  console.log(`Getting keys & values using foreach: ${key} : ${value} `);
+});
